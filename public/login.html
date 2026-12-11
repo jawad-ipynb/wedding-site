@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sign in · Jawad Wedding Films & Photography</title>
+<meta name="description" content="Sign in or create your Jawad Wedding Films account — track your enquiry, manage your dates and leave a review.">
+<meta name="theme-color" content="#141019">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="/css/site.css" rel="stylesheet">
+</head>
+<body class="auth-body">
+
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<div class="auth-wrap">
+  <!-- Left: cinematic visual -->
+  <aside class="auth-visual">
+    <img class="photo" src="/img/header-slider-2.jpg" alt="A bride and groom sharing a quiet moment">
+    <div class="veil"></div>
+    <div class="frame"></div>
+    <a class="auth-brand" href="/">Jawad<span>.</span></a>
+    <blockquote id="authQuote">
+      He photographed the day exactly as it felt — we cry happy tears every time we open the gallery.
+      <cite id="authCite">Ayesha &amp; Hamza · Lahore</cite>
+    </blockquote>
+  </aside>
+
+  <!-- Right: the account card -->
+  <main class="auth-panel">
+    <section class="auth-card reveal in" id="authCard">
+      <h1 id="authTitle">Welcome back</h1>
+      <p class="sub" id="authSub">Log in to follow your enquiry, hold dates and write your review.</p>
+
+      <div class="auth-tabs" id="authTabs" role="tablist" aria-label="Login or create an account">
+        <button type="button" id="tabLogin" aria-selected="true">Sign in</button>
+        <button type="button" id="tabSignup" aria-selected="false">Create account</button>
+      </div>
+
+      <!-- ============ SIGN IN ============ -->
+      <form id="loginForm" novalidate>
+        <div class="field">
+          <input id="liUser" name="username" placeholder=" " autocomplete="username" required>
+          <label for="liUser">Username or email</label>
+        </div>
+        <div class="field">
+          <input id="liPass" name="password" type="password" placeholder=" " autocomplete="current-password" required>
+          <label for="liPass">Password</label>
+          <button class="peek" type="button" data-peek="liPass" aria-label="Show password">👁</button>
+        </div>
+        <button class="btn gold" type="submit" style="width:100%;justify-content:center">Sign in</button>
+        <p class="auth-msg" id="liMsg" role="status" aria-live="polite"></p>
+      </form>
+
+      <!-- ============ SIGN UP ============ -->
+      <form id="signupForm" hidden novalidate>
+        <div class="field">
+          <input id="suName" name="full_name" placeholder=" " autocomplete="name">
+          <label for="suName">Your name</label>
+          <p class="field-hint">First names are fine — “Ayesha &amp; Hamza” is even better.</p>
+        </div>
+        <div class="field">
+          <input id="suUser" name="username" placeholder=" " autocomplete="username" required>
+          <label for="suUser">Pick a username</label>
+        </div>
+        <div class="field">
+          <input id="suEmail" name="email" type="email" placeholder=" " autocomplete="email" required>
+          <label for="suEmail">Email</label>
+        </div>
+        <div class="field">
+          <input id="suPass" name="password" type="password" placeholder=" " autocomplete="new-password" required>
+          <label for="suPass">Password</label>
+          <button class="peek" type="button" data-peek="suPass" aria-label="Show password">👁</button>
+        </div>
+        <div class="meter" id="suMeter" data-score="0" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <button class="btn gold" type="submit" style="width:100%;justify-content:center">Create my account</button>
+        <p class="auth-msg" id="suMsg" role="status" aria-live="polite"></p>
+      </form>
+
+      <p class="auth-alt">Studio team? The same login opens the <a href="/admin">admin dashboard</a>.</p>
+      <div class="auth-meta">
+        <span>Demo admin · <b>jawad</b> / <b>Shalimar2027</b></span>
+        <span>By signing up you agree to be contacted about your own enquiry only. No spam — ever.</span>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script src="/js/auth.js" defer></script>
+</body>
+</html>

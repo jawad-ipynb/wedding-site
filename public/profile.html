@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Your profile · Jawad Wedding Films & Photography</title>
+<meta name="description" content="Your Jawad Wedding Films account — your details, your enquiry timeline and your reviews.">
+<meta name="theme-color" content="#141019">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="/css/site.css" rel="stylesheet">
+</head>
+<body>
+
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="nav">
+  <a class="brand" href="/">Jawad<span>.</span></a>
+  <nav id="links" class="open" style="position:static;display:flex;background:none;border:0">
+    <a href="/#work">Work</a>
+    <a href="/#packages">Packages</a>
+    <a href="/#reviews">Reviews</a>
+    <a href="/#contact">Contact</a>
+    <a class="btn wa" href="https://wa.me/923442570601?text=Hi%20Jawad!%20A%20quick%20question%20from%20my%20studio%20profile." target="_blank" rel="noopener">WhatsApp</a>
+    <button class="btn ghost" id="signOut" type="button">Sign out</button>
+  </nav>
+</header>
+
+<div class="profile-shell">
+  <!-- ================= profile hero ================= -->
+  <div class="profile-hero reveal in">
+    <div class="avatar-ring" id="avatarRing"><span id="avatarInner">…</span></div>
+    <div>
+      <p class="eyebrow">Your studio profile</p>
+      <h1 id="heroName">Loading…</h1>
+      <div class="meta">
+        <span>@<b id="heroUsername">—</b></span>
+        <span><span class="role-chip" id="heroRole">guest</span></span>
+        <span>Member since <b id="heroSince">—</b></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="profile-grid">
+    <!-- ============ left column ============ -->
+    <div style="display:grid;gap:1.4rem">
+      <section class="pcard reveal in">
+        <h2>Your details</h2>
+        <form id="detailsForm" class="form-grid" style="grid-template-columns:1fr" novalidate>
+          <label>Your names<input name="full_name" placeholder="Ayesha & Hamza" autocomplete="name"></label>
+          <label>Email<input name="email" type="email" placeholder="you@example.com" autocomplete="email"></label>
+          <label>Phone / WhatsApp<input name="phone" placeholder="+92 3XX XXXXXXX" autocomplete="tel"></label>
+          <label>Partner<input name="partner_name" placeholder="Hamza"></label>
+          <label>Wedding date<input name="wedding_date" type="date"></label>
+          <label>Avatar — emoji, initials or image link<input name="avatar" placeholder="💍 or https://…"></label>
+          <label>Bio<input name="bio" placeholder="Mehndi in Lahore, Baraat in Islamabad…"></label>
+          <button class="btn gold" type="submit">Save details</button>
+          <p class="status" id="detailsMsg" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="pcard reveal in">
+        <h2>Password</h2>
+        <form id="pwForm" class="form-grid" style="grid-template-columns:1fr" novalidate>
+          <label>Current password<input name="current" type="password" autocomplete="current-password" required></label>
+          <label>New password<input name="next" type="password" autocomplete="new-password" required></label>
+          <div class="meter" id="pwMeter" data-score="0" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <button class="btn ghost" type="submit">Change password</button>
+          <p class="status" id="pwMsg" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </div>
+
+    <!-- ============ right column ============ -->
+    <div style="display:grid;gap:1.4rem">
+      <section class="pcard reveal in">
+        <p class="eyebrow">Write a review</p>
+        <h2>How was the big day?</h2>
+        <p style="color:var(--soft);font-size:.9rem;margin:0 0 1rem">Reviews appear on the public site once Jawad approves them.</p>
+        <div class="star-pick" id="starPick" role="radiogroup" aria-label="Star rating">
+          <button type="button" data-v="1" aria-label="1 star">★</button>
+          <button type="button" data-v="2" aria-label="2 stars">★</button>
+          <button type="button" data-v="3" aria-label="3 stars">★</button>
+          <button type="button" data-v="4" aria-label="4 stars">★</button>
+          <button type="button" data-v="5" aria-label="5 stars" class="on">★</button>
+        </div>
+        <p class="star-note" id="starNote">Love it — one of the best days of our lives</p>
+        <textarea id="reviewText" rows="3" placeholder="Jawad caught the moment my father cried at the Nikah…"></textarea>
+        <button class="btn gold" id="reviewSend" type="button" style="margin-top:1rem">Submit review</button>
+        <p class="status" id="reviewMsg" role="status" aria-live="polite"></p>
+      </section>
+
+      <section class="pcard reveal in">
+        <h2>My reviews</h2>
+        <div class="timeline" id="myReviews"><p class="empty-note">Loading…</p></div>
+      </section>
+
+      <section class="pcard reveal in">
+        <h2>My enquiries</h2>
+        <div class="timeline" id="myEnquiries"><p class="empty-note">Loading…</p></div>
+      </section>
+    </div>
+  </div>
+</div>
+
+<script src="/js/profile.js" defer></script>
+</body>
+</html>

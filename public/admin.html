@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Admin — Jawad Wedding</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📷</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="/css/site.css" rel="stylesheet">
+<link href="/css/admin.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- ================= LOGIN ================= -->
+<div id="loginView" class="login-wrap">
+  <form id="loginForm" class="login-card">
+    <h1>Studio Admin</h1>
+    <p class="lede" style="margin:0 0 1.5rem">Sign in to manage bookings, enquiries & the site.</p>
+    <label>Username <input name="username" required autocomplete="username"></label>
+    <label>Password <input name="password" type="password" required autocomplete="current-password"></label>
+    <button class="btn gold" type="submit">Sign in</button>
+    <p class="status" id="loginStatus" role="status"></p>
+    <p style="margin:1rem 0 0"><a href="/">← Back to the website</a></p>
+  </form>
+</div>
+
+<!-- ================= APP ================= -->
+<div id="appView" class="shell" hidden>
+  <aside class="side">
+    <div class="side-brand">Studio <span>Admin</span></div>
+    <nav id="sideNav">
+      <button class="active" data-view="dash">Dashboard</button>
+      <button data-view="enquiries">Enquiries <b class="pill" id="pillNew">0</b></button>
+      <button data-view="bookings">Bookings</button>
+      <button data-view="availability">Availability</button>
+      <button data-view="albums">Albums</button>
+      <button data-view="testimonials">Reviews</button>
+      <button data-view="newsletter">Newsletter</button>
+      <button data-view="settings">Settings</button>
+    </nav>
+    <a class="out" href="/">View site ↗</a>
+    <button class="out" id="logoutBtn">Sign out</button>
+  </aside>
+
+  <main class="main">
+    <!-- DASHBOARD -->
+    <section data-pane="dash" class="pane active">
+      <h2>Dashboard</h2>
+      <div class="stats" id="statCards"></div>
+      <div class="two-col">
+        <div class="panel"><h3>Enquiries / month</h3><div id="perMonth" class="bars"></div></div>
+        <div class="panel"><h3>Next jobs</h3><div id="upcoming" class="rows"></div></div>
+        <div class="panel"><h3>Latest enquiries</h3><div id="latestEq" class="rows"></div></div>
+        <div class="panel"><h3>Package popularity</h3><div id="pkgPop" class="bars"></div></div>
+      </div>
+    </section>
+
+    <!-- ENQUIRIES -->
+    <section data-pane="enquiries" class="pane">
+      <h2>Enquiries</h2>
+      <div class="toolbar">
+        <select id="eqFilter">
+          <option value="">All statuses</option>
+          <option value="new">New</option><option value="read">Read</option>
+          <option value="replied">Replied</option><option value="archived">Archived</option>
+        </select>
+        <input id="eqSearch" placeholder="Search name / email / venue…">
+      </div>
+      <div class="table-wrap"><table id="eqTable"></table></div>
+    </section>
+
+    <!-- BOOKINGS -->
+    <section data-pane="bookings" class="pane">
+      <h2>Bookings diary</h2>
+      <details class="panel">
+        <summary>+ New booking</summary>
+        <form id="newBooking" class="form-grid">
+          <label>Couple <input name="name" required></label>
+          <label>Date <input name="event_date" type="date" required></label>
+          <label>Venue <input name="venue"></label>
+          <label>Amount (₨) <input name="amount_pkr" type="number" min="0" value="0"></label>
+          <label>Notes <input name="notes"></label>
+          <button class="btn gold" type="submit">Create</button>
+          <p class="status" id="bkStatus"></p>
+        </form>
+      </details>
+      <div class="table-wrap"><table id="bkTable"></table></div>
+    </section>
+
+    <!-- AVAILABILITY -->
+    <section data-pane="availability" class="pane">
+      <h2>Block dates</h2>
+      <p class="lede">Holidays and off-days never collide with bookings — the engine enforces it.</p>
+      <form id="blockForm" class="toolbar">
+        <input type="date" id="blockDate" required aria-label="Date to block">
+        <input id="blockReason" placeholder="Reason (e.g. Eid break)" aria-label="Reason">
+        <button class="btn gold" type="submit">Block date</button>
+      </form>
+      <div class="table-wrap"><table id="blockedTable"></table></div>
+    </section>
+
+    <!-- ALBUMS -->
+    <section data-pane="albums" class="pane">
+      <h2>Portfolio albums</h2>
+      <details class="panel">
+        <summary>+ New album</summary>
+        <form id="newAlbum" class="form-grid">
+          <label class="wide">Title <input name="title" required placeholder="Names — City"></label>
+          <label class="wide">Description <input name="description"></label>
+          <button class="btn gold" type="submit">Create album</button>
+          <p class="status" id="alStatus"></p>
+        </form>
+      </details>
+      <div id="albumList" class="album-list"></div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section data-pane="testimonials" class="pane">
+      <h2>Couple reviews</h2>
+      <div id="tList" class="album-list"></div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section data-pane="newsletter" class="pane">
+      <h2>Newsletter</h2>
+      <p class="lede" id="newsCount"></p>
+      <div class="table-wrap"><table id="newsTable"></table></div>
+    </section>
+
+    <!-- SETTINGS -->
+    <section data-pane="settings" class="pane">
+      <h2>Site settings</h2>
+      <form id="cfgForm" class="form-grid">
+        <label>WhatsApp number (wa.me digits) <input name="whatsapp_number" placeholder="923442570601"></label>
+        <label>WhatsApp display <input name="whatsapp_display" placeholder="+92 344 2570 601"></label>
+        <label>Instagram URL <input name="instagram"></label>
+        <label>Facebook URL <input name="facebook"></label>
+        <label>Email <input name="email" type="email"></label>
+        <label>City <input name="city"></label>
+        <label>Booking notice (days) <input name="booking_lead_days" type="number" min="0" max="365"></label>
+        <label>Max weddings / year <input name="max_bookings_per_year" type="number" min="1" max="500"></label>
+        <button class="btn gold" type="submit">Save settings</button>
+        <p class="status" id="cfgStatus"></p>
+      </form>
+    </section>
+  </main>
+</div>
+
+<script src="/js/admin.js" defer></script>
+</body>
+</html>

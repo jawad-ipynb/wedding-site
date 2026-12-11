@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jawad — Wedding Films & Photography</title>
+<meta name="description" content="Candid wedding photography and films across Pakistan. Check live availability, book a date, or message Jawad on WhatsApp.">
+<meta name="theme-color" content="#141019">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💍</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="/css/site.css" rel="stylesheet">
+</head>
+<body id="top">
+
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+
+<header class="nav">
+  <a class="brand" href="#top">Jawad<span>.</span></a>
+  <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links">
+    <a href="#story">Story</a>
+    <a href="#packages">Packages</a>
+    <a href="#work">Work</a>
+    <a href="#availability">Availability</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a href="#book">Book a date</a>
+    <span id="authSlot"><a class="session ghosty" href="/login"><span class="who">Sign in</span></a></span>
+    <a id="waNavTab" class="btn wa" href="https://wa.me/923442570601?text=Hi%20Jawad!%20I%20saw%20your%20wedding%20site%20—%20I%27d%20love%20to%20talk." target="_blank" rel="noopener" aria-label="Chat with Jawad on WhatsApp">WhatsApp</a>
+    <button class="theme" aria-label="Switch light or dark theme">◐</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <h1>Your day,<br><em>kept honestly.</em></h1>
+    <figure class="hero-img reveal">
+      <img src="/img/header-slider-1.jpg" alt="A couple holding hands at their wedding" fetchpriority="high">
+    </figure>
+    <div>
+      <p class="lede">I’m Jawad — a wedding photographer & filmmaker from Lahore. I stay out of the way and photograph what actually happens, so the pictures feel like the day felt.</p>
+      <div class="hero-cta">
+        <a class="btn gold" href="#availability">Check my dates</a>
+        <a class="btn wa" id="heroWa" href="https://wa.me/923442570601?text=Hi%20Jawad!%20Is%20my%20wedding%20date%20free%3F" target="_blank" rel="noopener">Chat on WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-meta">
+      <span><b id="heroNextDate">—</b> next date free</span>
+      <span><b>25</b> weddings a year, max</span>
+      <span><b>4 weeks</b> to your gallery</span>
+    </div>
+  </section>
+
+  <!-- ================= MARQUEE ================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-inner">
+      <span>Baraat</span><span>Nikah</span><span>Mehndi</span><span>Walima</span><span>First look</span><span>Rukhsati</span><span>Golden hour</span><span>The last dance</span>
+      <span>Baraat</span><span>Nikah</span><span>Mehndi</span><span>Walima</span><span>First look</span><span>Rukhsati</span><span>Golden hour</span><span>The last dance</span>
+    </div>
+  </div>
+
+  <!-- ================= STORY ================= -->
+  <section id="story" class="about">
+    <img class="about-img reveal" src="/img/about.jpg" alt="Jawad with his camera" loading="lazy">
+    <div class="reveal">
+      <p class="eyebrow">The story</p>
+      <h2>A quiet camera in a loud room</h2>
+      <p>Most of the best moments at a wedding last a second: a father’s glance, a friend’s laugh mid-speech, a hand finding another hand. My job is to be ready for them without asking anyone to pose.</p>
+      <p>Every booking includes a planning call, a full-day timeline, and an online gallery delivered within four weeks — with cinema-grade films for couples who want the whole story.</p>
+      <dl class="facts">
+        <div><dt>Galleries delivered in</dt><dd>4 weeks</dd></div>
+        <div><dt>Weddings a year</dt><dd>25 max</dd></div>
+        <div><dt>Travel</dt><dd>Anywhere</dd></div>
+        <div><dt>Reply within</dt><dd>2 days</dd></div>
+        <div><dt>WhatsApp</dt><dd>Always on</dd></div>
+        <div><dt>Since</dt><dd>2016</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ================= PACKAGES ================= -->
+  <section id="packages">
+    <p class="eyebrow">Investment</p>
+    <h2>Pick the shape of your story</h2>
+    <p class="lede">Three honest tiers. Every one includes the planning call, the timeline, and the gallery. Prices for Lahore/Islamabad/Karachi; travel quoted separately.</p>
+    <div class="cards" id="packageCards"><!-- rendered from /api/packages --></div>
+  </section>
+
+  <!-- ================= WORK ================= -->
+  <section id="work">
+    <p class="eyebrow">Recent work</p>
+    <h2>Weddings I keep going back to</h2>
+    <p class="album-chip" id="albumHint"></p>
+    <div class="bento" id="portfolioGrid"><!-- rendered from /api/albums --></div>
+  </section>
+
+  <!-- ================= AVAILABILITY ================= -->
+  <section id="availability">
+    <p class="eyebrow">Live availability</p>
+    <h2>Find a free date in seconds</h2>
+    <p class="lede">This calendar is wired straight into my booking diary. Tap any green date to check it instantly, or message me on WhatsApp and I’ll confirm.</p>
+    <div class="avail">
+      <div class="cal reveal">
+        <div class="cal-head">
+          <h3 id="calTitle">—</h3>
+          <div>
+            <button class="cal-nav" id="calPrev" aria-label="Previous month">‹</button>
+            <button class="cal-nav" id="calNext" aria-label="Next month">›</button>
+          </div>
+        </div>
+        <div class="cal-grid" id="calGrid" aria-label="Availability calendar"></div>
+        <div class="cal-legend">
+          <span><i class="l-avail"></i>Available</span>
+          <span><i class="l-booked"></i>Booked</span>
+          <span><i class="l-blocked"></i>Blocked / holiday</span>
+        </div>
+        <p class="toast" id="calToast" role="status" aria-live="polite"></p>
+      </div>
+      <div class="free-dates reveal">
+        <h4>Next dates free</h4>
+        <div id="freeDates"><!-- rendered from /api/availability/next --></div>
+        <p class="lede" style="margin-top:1rem">Prefer to talk? The whole studio runs on
+          <a class="wa-inline" id="availWaLink" href="https://wa.me/923442570601" target="_blank" rel="noopener">WhatsApp — <span id="waNumberText">+92 344 2570 601</span></a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REVIEWS (review tools) ================= -->
+  <section id="reviews">
+    <p class="eyebrow">Reviews</p>
+    <h2>What couples say after the gallery arrives</h2>
+    <div class="review-tools">
+      <p class="lede" style="margin:0">Every review comes from a real, logged-in couple — rated on five stars and published with Jawad’s approval.</p>
+      <button class="btn gold" id="openReview" type="button">★&nbsp; Write a review</button>
+    </div>
+    <div class="reviews-head">
+      <aside class="rating-summary reveal">
+        <div class="rating-top">
+          <div class="big-score"><span id="avgScore">—</span><small>/5</small></div>
+          <div>
+            <div class="stars-lg" id="avgStars"></div>
+            <p class="votes"><b class="count" id="totalVotes" data-target="0">0</b> published reviews</p>
+          </div>
+        </div>
+        <div class="dist" id="distRows">
+          <div class="dist-row"><span>5 ★</span><div class="dist-bar"><b data-star="5"></b></div><span data-n="5">0</span></div>
+          <div class="dist-row"><span>4 ★</span><div class="dist-bar"><b data-star="4"></b></div><span data-n="4">0</span></div>
+          <div class="dist-row"><span>3 ★</span><div class="dist-bar"><b data-star="3"></b></div><span data-n="3">0</span></div>
+          <div class="dist-row"><span>2 ★</span><div class="dist-bar"><b data-star="2"></b></div><span data-n="2">0</span></div>
+          <div class="dist-row"><span>1 ★</span><div class="dist-bar"><b data-star="1"></b></div><span data-n="1">0</span></div>
+        </div>
+      </aside>
+      <div class="rv-grid" id="reviewGrid"><p class="empty-note">Loading reviews…</p></div>
+    </div>
+  </section>
+
+  <!-- ================= BOOKING ================= -->
+  <section id="book">
+    <p class="eyebrow">Book a date</p>
+    <h2>Tell me about your day</h2>
+    <p class="lede">I reply within two days. Or skip the form and message me directly on
+      <a class="wa-inline" id="bookWaLink" href="https://wa.me/923442570601?text=Hi%20Jawad!%20I%20want%20to%20book%20a%20wedding%20date." target="_blank" rel="noopener">WhatsApp</a>.</p>
+    <form id="bookForm" class="form-grid" novalidate>
+      <label>Your names<input name="name" required autocomplete="name" placeholder="Ayesha & Hamza"></label>
+      <label>Email<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+      <label>Phone / WhatsApp<input name="phone" autocomplete="tel" placeholder="+92 3XX XXXXXXX"></label>
+      <label>Wedding date<input name="date" type="date" required></label>
+      <label>Venue or city<input name="venue" placeholder="Faletti’s, Lahore"></label>
+      <label>Package
+        <select name="package" id="packageSelect">
+          <option value="">Still deciding</option>
+        </select>
+      </label>
+      <label class="wide">Anything else<textarea name="msg" rows="4" placeholder="Times, rituals, surprises, drone dreams…"></textarea></label>
+      <button class="btn gold" type="submit">Send enquiry</button>
+      <button class="btn wa" type="button" id="waSend">Send on WhatsApp instead</button>
+      <p class="status" id="bookStatus" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+  <!-- ================= CONTACT US ================= -->
+  <section id="contact">
+    <p class="eyebrow">Contact us</p>
+    <h2>Say salam — the kettle is always on</h2>
+    <p class="lede">Questions about packages, travel or a date next winter? Reach the studio on any of these, or use the form below.</p>
+    <div class="contact-bento">
+      <a class="contact-card wa" id="cardWa" href="https://wa.me/923442570601?text=Hi%20Jawad!%20Loved%20your%20work." target="_blank" rel="noopener">
+        <span class="ico">✆</span>
+        <h3>WhatsApp</h3>
+        <p><span id="cardWaNum">+92 344 2570 601</span><br>Fastest — usually minutes</p>
+      </a>
+      <a class="contact-card" href="mailto:hello@jawadfilms.pk">
+        <span class="ico">✉</span>
+        <h3>Email</h3>
+        <p>hello@jawadfilms.pk<br>Full proposals &amp; contracts</p>
+      </a>
+      <div class="contact-card">
+        <span class="ico">⌖</span>
+        <h3>Studio</h3>
+        <p>Lahore, Pakistan<br>By appointment only</p>
+      </div>
+      <div class="contact-card">
+        <span class="ico">◷</span>
+        <h3>Replies</h3>
+        <p>Within 2 days<br>Mon–Sat, 10:00–19:00 PKT</p>
+      </div>
+    </div>
+    <div class="contact-split">
+      <div class="contact-aside reveal">
+        <h3 style="margin:0">Prefer to talk?</h3>
+        <p style="color:var(--soft);margin:0">The whole studio runs on WhatsApp — send a voice note, a screenshot of your venue, or just “is our date free?” and Jawad will confirm personally.</p>
+        <a class="btn wa" id="contactWaBtn" href="https://wa.me/923442570601" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <span class="kbd-chip">◷ Mon–Sat · 10:00–19:00 PKT</span>
+        <span class="kbd-chip">⌖ Gulberg III, Lahore · visits by appointment</span>
+      </div>
+      <form id="contactForm" class="form-grid" novalidate>
+        <label>Your name<input name="name" required autocomplete="name" placeholder="Ayesha Khan"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email" placeholder="you@example.com"></label>
+        <label>Phone / WhatsApp<input name="phone" autocomplete="tel" placeholder="+92 3XX XXXXXXX"></label>
+        <label>Subject
+          <select name="subject">
+            <option value="general">General question</option>
+            <option value="packages">Packages &amp; pricing</option>
+            <option value="travel">Travel / destination</option>
+            <option value="prints">Prints &amp; albums</option>
+            <option value="other">Something else</option>
+          </select>
+        </label>
+        <label class="wide">Message<input name="message" required rows="4" placeholder="Assalam-o-alaikum Jawad — we saw the Margalla hills story and…"></label>
+        <button class="btn gold" type="submit">Send message</button>
+        <button class="btn wa" type="button" id="contactWaSend">Ask on WhatsApp instead</button>
+        <p class="status" id="contactStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= NEWSLETTER ================= -->
+  <section class="band">
+    <div class="band-inner">
+      <div>
+        <h3>Real weddings, once a month</h3>
+        <p style="margin:0;color:var(--soft)">One email: a full wedding story and one honest lesson. No spam, unsubscribe anytime.</p>
+      </div>
+      <form id="newsForm">
+        <input type="email" name="email" required placeholder="your@email.com" aria-label="Email for newsletter">
+        <button class="btn gold" type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© <span id="yr"></span> Jawad Wedding Films & Photography · Lahore, Pakistan</p>
+  <nav class="social" aria-label="Social media">
+    <a href="https://www.instagram.com/yopo.pk/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.facebook.com/profile.php?id=61572934661039" target="_blank" rel="noopener">Facebook</a>
+    <a class="wa-inline" id="footerWa" href="https://wa.me/923442570601" target="_blank" rel="noopener">WhatsApp</a>
+    <a href="#top">Back to top</a>
+  </nav>
+</footer>
+
+<!-- Floating WhatsApp bubble -->
+<a class="wa-fab" id="waFab" href="https://wa.me/923442570601?text=Hi%20Jawad!%20Loved%20your%20work." target="_blank" rel="noopener" aria-label="Chat with Jawad on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.6.8 5 2.2 7L4 29l7.3-2.1c1.8.9 3.9 1.4 6 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.9 0-3.6-.5-5.2-1.4l-.4-.2-4.3 1.2 1.2-4.2-.3-.4C5.8 18.3 5.2 16.7 5.2 15c0-6 4.8-10.8 10.8-10.8S26.8 9 26.8 15 22 24.8 16 24.8zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.8 1-.9 1.1-.2.2-.4.2-.6.1-.3-.1-1.2-.4-2.2-1.4-.8-.7-1.3-1.6-1.5-1.9-.2-.3 0-.5.1-.6l.4-.5c.1-.1.2-.3.3-.4.1-.2 0-.4 0-.5 0-.1-.8-1.9-1-2.6-.3-.6-.6-.5-.8-.5h-.7c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.1 4.9 4.3 2.4 1 2.9.8 3.5.8.5-.1 1.6-.7 1.8-1.3.2-.7.2-1.2.2-1.3-.1-.2-.2-.2-.4-.3z"/></svg>
+</a>
+<div class="wa-tip">Chat with Jawad — replies fast</div>
+
+<dialog id="lightbox"><img alt=""><button class="close" aria-label="Close photo">✕</button></dialog>
+
+<!-- Write-a-review dialog (review tools) -->
+<dialog id="reviewDialog" class="review-dialog">
+  <button class="close" type="button" aria-label="Close review form">✕</button>
+  <h3>Write your review</h3>
+  <p style="color:var(--soft);font-size:.9rem;margin:0 0 1rem">Reviews post from real accounts and go live once approved.</p>
+  <div id="rvAuthed" hidden>
+    <div class="star-pick" id="dlgStars">
+      <button type="button" data-v="1" aria-label="1 star">★</button>
+      <button type="button" data-v="2" aria-label="2 stars">★</button>
+      <button type="button" data-v="3" aria-label="3 stars">★</button>
+      <button type="button" data-v="4" aria-label="4 stars">★</button>
+      <button type="button" data-v="5" aria-label="5 stars" class="on">★</button>
+    </div>
+    <p class="star-note" id="dlgStarNote">Love it — one of the best days of our lives</p>
+    <textarea id="dlgText" rows="4" placeholder="Jawad caught the moment my father cried at the Nikah…"></textarea>
+    <button class="btn gold" id="dlgSubmit" type="button" style="width:100%;justify-content:center;margin-top:1rem">Submit review</button>
+    <p class="status" id="dlgMsg" role="status" aria-live="polite"></p>
+  </div>
+  <div id="rvGuest">
+    <p class="empty-note" style="text-align:left">Reviews post from couple accounts — it keeps every star honest.<br><br>
+      <a class="btn gold" href="/login?next=/" style="margin-right:.6rem">Sign in / create account</a>
+      <span style="color:var(--soft);font-size:.85rem">takes 30 seconds</span></p>
+  </div>
+</dialog>
+
+<script src="/js/app.js" defer></script>
+</body>
+</html>
